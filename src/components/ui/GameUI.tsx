@@ -63,8 +63,8 @@ const GameUI = () => {
   if (gameState === 'mapselect') {
     const maps: { id: MapType; name: string; icon: string; available: boolean; desc: string }[] = [
       { id: 'space', name: 'Neon Galaxy', icon: '🌌', available: true, desc: 'Dodge goofy asteroids in space!' },
-      { id: 'desert', name: 'Sand Oasis', icon: '🏜️', available: false, desc: 'Coming soon!' },
-      { id: 'ocean', name: 'Bubble Reef', icon: '🐠', available: false, desc: 'Coming soon!' },
+      { id: 'desert', name: 'Sand Oasis', icon: '🏜️', available: true, desc: 'Fly through cacti & pyramids!' },
+      { id: 'ocean', name: 'Bubble Reef', icon: '🐠', available: true, desc: 'Swim past corals & jellyfish!' },
     ];
 
     return (
