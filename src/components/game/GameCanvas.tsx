@@ -6,7 +6,7 @@ const GameCanvas = () => {
   return (
     <div className="fixed inset-0">
       <Canvas
-        camera={{ position: [0, 2, 8], fov: 60 }}
+        camera={{ position: [0, 2, -8], fov: 60 }}
         dpr={[1, 2]}
       >
         <Suspense fallback={null}>
